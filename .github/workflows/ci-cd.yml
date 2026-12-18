@@ -62,12 +62,12 @@ jobs:
               --network todoapp-network \
               -p 5001:5000 \
               -e MONGO_URI="$MONGO_URI" \
-              swathisgit/todoapp-backend:latest
+              rashafkv/task-backend:latest
 
             sudo docker run -d \
               --name todoapp-frontendcontainer \
               --network todoapp-network \
               -p 80:80 \
-              swathisgit/todoapp-frontend:latest
+              rashafkv/frontend-image:latest
 
             sudo docker ps
