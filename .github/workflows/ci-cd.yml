@@ -27,14 +27,14 @@ jobs:
         with:
           context: ./backend
           push: true
-          tags: swathisgit/todoapp-backend:latest
+          tags: rashafkv/task-backend:latest
 
       - name: Build and push frontend
         uses: docker/build-push-action@v6
         with:
           context: ./frontend
           push: true
-          tags: swathisgit/todoapp-frontend:latest
+          tags: rashafkv/frontend-image:latest
 
   deploy:
     needs: build-and-push
