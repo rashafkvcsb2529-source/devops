@@ -15,7 +15,7 @@ function App() {
   };
 
   const addTask = async () => {
-    const res = await axios.post(`http://${window.location.hostname}:5001/api/tasks`, ...)
+    const res = await axios.post(`http://${window.location.hostname}:5001/api/tasks`)
     setTasks([...tasks, res.data]);
     setTitle('');
   };
